@@ -1,0 +1,44 @@
+{
+  "rows": {
+    "train": 97075,
+    "valid": 7803,
+    "test": 25757
+  },
+  "xgboost_params": {
+    "n_estimators": 1200,
+    "max_depth": 10
+  },
+  "test_metrics": {
+    "Baseline (median fare)": {
+      "mae": 60.88,
+      "mape": 24.53,
+      "r2": -0.1245,
+      "train_seconds": 0.0
+    },
+    "Linear Regression": {
+      "mae": 45.28,
+      "mape": 16.43,
+      "r2": 0.3481,
+      "train_seconds": 0.5
+    },
+    "XGBoost": {
+      "mae": 36.39,
+      "mape": 13.82,
+      "r2": 0.5397,
+      "train_seconds": 13.4
+    }
+  },
+  "xgboost_permutation_importance_mae": {
+    "log_miles": 29.86,
+    "low_cost_present": 7.18,
+    "log_passengers": 7.0,
+    "carrier_lg": 4.17,
+    "airport_1": 3.52,
+    "carrier_low": 3.42,
+    "airport_2": 3.27,
+    "lf_ms": 3.06,
+    "large_ms": 1.3,
+    "quarter": 0.8,
+    "years_since_2010": 0.0
+  }
+}
