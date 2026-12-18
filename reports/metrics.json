@@ -19,13 +19,13 @@
       "mae": 45.28,
       "mape": 16.43,
       "r2": 0.3481,
-      "train_seconds": 0.5
+      "train_seconds": 0.7
     },
     "XGBoost": {
       "mae": 36.39,
       "mape": 13.82,
       "r2": 0.5397,
-      "train_seconds": 13.4
+      "train_seconds": 12.4
     }
   },
   "xgboost_permutation_importance_mae": {

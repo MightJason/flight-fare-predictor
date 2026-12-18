@@ -42,7 +42,7 @@ def predicted_vs_actual(y_true, predictions: dict, path: Path) -> None:
         ax.set_xlabel("Actual average fare ($)")
         ax.legend(loc="upper left", frameon=False)
     axes[0].set_ylabel("Predicted fare ($)")
-    fig.suptitle("Predicted vs. actual fares, 2023–2026 test set", fontweight="bold")
+    fig.suptitle("Predicted vs. actual fares, 2023-2026 test set", fontweight="bold")
     _save(fig, path)
 
 
@@ -56,14 +56,14 @@ def residuals(y_true, predictions: dict, path: Path) -> None:
     ax.axvline(0, color="black", lw=1)
     ax.set_xlabel("Prediction error ($): predicted minus actual")
     ax.set_ylabel("Routes")
-    ax.set_title("Residual distribution on the 2023–2026 test set")
+    ax.set_title("Residual distribution on the 2023-2026 test set")
     ax.legend(frameon=False)
     _save(fig, path)
 
 
 def error_by_distance(test: pd.DataFrame, predictions: dict, path: Path) -> None:
     buckets = pd.cut(test["nsmiles"], [0, 500, 1000, 1500, 2000, 3000],
-                     labels=["<500", "500–1k", "1k–1.5k", "1.5k–2k", "2k+"])
+                     labels=["<500", "500-1k", "1k-1.5k", "1.5k-2k", "2k+"])
     fig, ax = plt.subplots(figsize=(8, 4.2))
     width = 0.38
     x = np.arange(len(buckets.cat.categories))

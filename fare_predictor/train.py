@@ -72,7 +72,7 @@ def run(data_path: Path, out_dir: Path) -> dict:
         seconds = time.perf_counter() - start
         predictions[name] = model.predict(test[FEATURES])
         results[name] = {**score(test[TARGET], predictions[name]), "train_seconds": round(seconds, 1)}
-        print(f"  {name:<24} MAE ${results[name]['mae']:>6.2f}   R² {results[name]['r2']:.3f}")
+        print(f"  {name:<24} MAE ${results[name]['mae']:>6.2f}   R^2 {results[name]['r2']:.3f}")
 
     # Which inputs matter? Shuffle one column at a time and see how much worse XGBoost gets.
     sample = test.sample(min(len(test), 8000), random_state=0)
